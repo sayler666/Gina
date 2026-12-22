@@ -181,6 +181,7 @@ private fun Content(
     val autofocusOnContentText = remember { mutableStateOf(false) }
     val isKeyboardOpen by keyboardAsState()
     val richTextState = rememberRichTextState()
+    richTextState.config.linkColor = MaterialTheme.colorScheme.primary
     val showFormatRow = remember { mutableStateOf(false) }
     val showImageCompressSettingsDialog = remember { mutableStateOf(false) }
 
