@@ -305,6 +305,7 @@ private fun TextContent(state: DayDetailsState) {
         WordCharsCounter(text = state.content.getTextWithoutHtml())
         SelectionContainer {
             val richTextState = rememberRichTextState()
+            richTextState.config.linkColor = MaterialTheme.colorScheme.primary
             richTextState.setTextOrHtml(state.content)
             RichText(
                 state = richTextState,

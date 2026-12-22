@@ -195,6 +195,7 @@ private fun Content(
     val showImageCompressSettingsDialog = remember { mutableStateOf(false) }
     val isKeyboardOpen by keyboardAsState()
     val richTextState = rememberRichTextState()
+    richTextState.config.linkColor = MaterialTheme.colorScheme.primary
     val showFormatRow = remember { mutableStateOf(false) }
 
     Scaffold(

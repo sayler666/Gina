@@ -79,7 +79,8 @@ fun RichTextEditor(
         callOnContentChanged = true
     }
 
-    BasicRichTextEditor(state = richTextState,
+    BasicRichTextEditor(
+        state = richTextState,
         modifier = Modifier
             .padding(16.dp, 8.dp)
             .fillMaxSize()
